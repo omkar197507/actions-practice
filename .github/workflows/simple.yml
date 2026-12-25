@@ -16,7 +16,7 @@ jobs:
 
   deploy:
     needs: test
-    if: github.event == 'push'
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
